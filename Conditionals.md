@@ -30,8 +30,10 @@ define main -> {
 If is a keyword to make multi-lined conditionals.
 
 ## Basic syntaxis
-```if <keyword> <condition> -> { 
-}```
+```kova
+if <keyword> <condition> -> { 
+}
+```
 ## Arguments
 | Argument | Definition |
 | -------- | ---------- |
@@ -48,8 +50,12 @@ If is a keyword to make multi-lined conditionals.
 
 | Eval-Keyword | Definition |
 | ------------ | ---------- |
-| equal | |
-| equal | |
+| equal | == |
+| nequal | != |
+| lequal | <= |
+| gequal | >= |
+| less | < |
+| greater | > |
 ## Example of use
 ```kova
 define main -> {
