@@ -15,6 +15,7 @@ define main -> {
 	var str "Hello world"
 	print "%str%
 }
+```
 
 # Var# (maths)
 Direct transpilation of set/a
