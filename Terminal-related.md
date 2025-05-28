@@ -50,6 +50,7 @@ Retreives user input.
 ## Basic Syntaxis
 ```kova
 input <variable> -> "<display>"
+```
 ## Arguments
 | Argument | Definition |
 | -------- | ---------- |
