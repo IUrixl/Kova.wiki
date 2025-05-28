@@ -8,3 +8,8 @@ define main -> {
     print "Hello world%escEM%"
 }
 ```
+
+## Basic tutorials
+
+## Documentation
+Kova counts with an official and up-to-date useful documentation with tons of examples for its use, including a Basic Syntaxis page. Make sure to check it out in case you need help!
