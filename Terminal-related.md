@@ -49,7 +49,7 @@ define main -> {
 Retreives user input.
 ## Basic Syntaxis
 ```kova
-input <variable> -> "<display>"
+input <variable> -> <display>
 ```
 ## Arguments
 | Argument | Definition |
