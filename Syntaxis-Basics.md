@@ -16,6 +16,9 @@ define main -> {
 }
 ```
 
+## Code comments
+You can always comment your kova code by using // at th beginning of a line :).
+
 ## Limitations and escape symbols
 Batch has lots of limitations when reading files such as ignoring or skipping characters that may be considered a "eol" like "!" or ",". To deal with this and be able to use all of batch's utils on kova there's specific variables for each character. They are scaped on each transpiled file at the very beginning before the transpiled-code section is ran.
 
