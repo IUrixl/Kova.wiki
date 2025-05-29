@@ -20,6 +20,16 @@ define main -> {
 	}
 }
 ```
+# Pointer loop
+Using unsafe labels AKA "codePointers" to make custom and unsafe loops within safe labels.
+## Example of use
+```kova
+define main -> {
+	.unsafe
+		print "Unsafe loop"
+	point unsafe
+}
+```
 
 # Fast stack addition and subtraction
 Just like C++ you can add or substract 1 from a variable typing less.
