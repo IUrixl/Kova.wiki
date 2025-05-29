@@ -21,7 +21,37 @@ define sum -> {
 }
 ```
 
+# Code pointer
+Code pointers are unsafe labels within safe labels that can only be called using point.\
+**NOTE: Pointers are not safe and using the point method will only allow u to jump to unsafe labels. Jump and run are only intended to be executed on safe labels, those that are defined and not inside other label's structures.**
+## Basic syntaxis
+```kova
+.<name>
+```
+## Arguments
+| Keyword | Definition |
+| ------- | ---------- |
+| Label | Name of the label to jump|
+## Example of use
+```kova
+.myPointer
+print "Unsafe loop!"
+point myPointer
+```
+
+# Point
+Jump to an unsafe label
+## Basic syntaxis
+```kova
+point <label>
+```
+## Arguments
+| Keyword | Definition |
+| ------- | ---------- |
+| Label | Name of the label to jump|
+
 # Jump
+Jump to a safe label
 ## Basic syntaxis
 ```kova
 jump <label>
@@ -31,8 +61,8 @@ jump <label>
 | ------- | ---------- |
 | Label | Name of the label to jump|
 
-
 # Run
+Run a safe label, transpilation of call.
 ## Basic syntaxis
 ```kova
 run <label> -> <argument chain>
