@@ -23,7 +23,7 @@ Direct transpilation of set/a
 ```kova
 var# <name> <eval>=
 ```
-**NOTE: <x> or %escST% must be used in order to be replaced with a * as batch uses * as a delim for some reason.**
+**NOTE: `<x>` or %escST% must be used in order to be replaced with a * as batch uses * as a delim for some reason.**
 ## Arguments
 | Argument | Definition |
 | -------- | ---------- |
