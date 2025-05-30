@@ -63,6 +63,31 @@ define main -> {
 }
 ```
 
+# Halt
+Halts, direct transpilation of exit.
+## Basic Syntaxis
+```kova
+halt <mode> <params>
+```
+## Arguments
+| Argument | Definition |
+| -------- | ---------- |
+| Mode | Mode for the halt command |
+| Params | Only needed during the "thread" mode |
+## Example of use
+```kova
+define main -> {
+	// halt whole process
+	halt all
+
+	// halt current process
+	halt running
+
+	// halt specific thread with its errorlevel
+	halt thread errorlevelhere
+}
+```
+
 # Title
 Changes the window's title.
 ## Basic Syntaxis
