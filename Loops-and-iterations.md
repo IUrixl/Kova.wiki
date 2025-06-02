@@ -20,6 +20,7 @@ define main -> {
 	}
 }
 ```
+
 # Pointer loop
 Using unsafe labels AKA "codePointers" to make custom and unsafe loops within safe labels.
 ## Example of use
