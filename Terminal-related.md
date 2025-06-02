@@ -104,3 +104,7 @@ define main -> {
 	title "My cool app"
 }
 ```
+
+# Execute
+
+# Cmd
