@@ -39,7 +39,3 @@ define main -> {
 # Directory
 
 # Delete
-
-# Execute
-
-# Cmd
