@@ -39,3 +39,18 @@ define main -> {
 # Directory
 
 # Delete
+Delete a file.
+## Basic Syntaxis
+```kova
+	delete <path>
+```
+## Arguments
+| Argument | Definition | 
+| -------- | ---------- |
+| Path | Path of the file to delete |
+## Example of use
+```kova
+define main -> {
+	delete myFile.txt
+}
+```
