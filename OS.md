@@ -20,8 +20,8 @@ define main -> {
 Write on a file.
 ## Basic Syntaxis
 ```kova
-	out <path> -> {
-	}
+out <path> -> {
+}
 ```
 ## Arguments
 | Argument | Definition | 
@@ -42,7 +42,7 @@ define main -> {
 Delete a file.
 ## Basic Syntaxis
 ```kova
-	delete <path>
+delete <path>
 ```
 ## Arguments
 | Argument | Definition | 
