@@ -36,8 +36,26 @@ define main -> {
 }
 ```
 
-# Directory
+# Where-as
+Safe wrapper of the "where" command in batch, allowing you to save the path of your query. In case it doesn't exist, it will return an empty string.
+## Basic Syntaxis
+```kova
+where-as <query> -> <returnVariable>
+```
+## Arguments
+| Argument | Definition | 
+| -------- | ---------- |
+| path | Query |
+| returnVariable | Variable that will store the result of the action |
+## Example of use
+```kova
+define main -> {
+	where-as kovac -> kovacPath
+	print "kovac is on: %kovacPath%"
+}
+```
 
+# Directory
 # Delete
 Delete a file.
 ## Basic Syntaxis
