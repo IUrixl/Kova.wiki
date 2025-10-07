@@ -36,7 +36,7 @@ define main -> {
 }
 ```
 
-# Where-as
+# Where
 Safe wrapper of the "where" command in batch, allowing you to save the path of your query. In case it doesn't exist, it will return an empty string.
 ## Basic Syntaxis
 ```kova
