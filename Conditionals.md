@@ -15,7 +15,7 @@ Case is a keyword to make single-lined basic conditionals.
 | defined | Used to check if a variable is defined |
 | undefined | Used to check if a variable is not defined |
 | existent | Used to check if a path exist in the os |
-| unexistent | Used to check if a path doesnt exist in the os |
+| nonexistent | Used to check if a path doesnt exist in the os |
 ## Example of use
 ```kova
 define main -> {
@@ -45,7 +45,7 @@ if <keyword> <condition> -> {
 | defined | Used to check if a variable is defined |
 | undefined | Used to check if a variable is not defined |
 | existent | Used to check if a path exist in the os |
-| unexistent | Used to check if a path doesnt exist in the os |
+| nonexistent | Used to check if a path doesnt exist in the os |
 | eval | Used to evaluate and compare 2 conditions |
 
 | Eval-Keyword | Definition |
