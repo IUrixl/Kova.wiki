@@ -71,3 +71,43 @@ define main -> {
 	}
 }
 ```
+
+# Eval
+Eval is a keyword to make single-lined composed conditionals.
+
+## Basic syntaxis
+```kova
+eval <term> <keyword> <eval> -> <execution>
+```
+## Arguments
+| Argument | Definition |
+| -------- | ---------- |
+| Term  | Variable, path or eval-case used as the condition |
+| Keyword | Keyword for the expression |
+| Eval | Variable, path or eval-case used as the condition |
+| Execution | Command to be run after |
+
+| Keyword | Definition |
+| ------- | ---------- |
+| equal | == |
+| nequal | != |
+| lequal | <= |
+| gequal | >= |
+| less | < |
+| greater | > |
+
+## Example of use
+```kova
+define main -> {
+	var v1 "Hi"
+	var v2 "Hi"
+
+	if defined v1 -> {
+		print "v1 is defined"
+
+		if eval v1 equal v2 -> {
+			print "v1 is the same as v2"
+		}
+	}
+}
+```
