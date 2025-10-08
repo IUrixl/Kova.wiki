@@ -124,3 +124,16 @@ define main -> {
 	print "%x%"
 }
 ```
+
+# Break
+Direct transpilation of break.
+## Example of use
+```kova
+define main -> {
+	read myFile.txt -> line content {
+		iterate content -> pos word {
+			eval "%em%word%em%" equal "end" -> break
+		}
+	}
+}
+```
