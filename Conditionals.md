@@ -99,15 +99,9 @@ eval <term> <keyword> <eval> -> <execution>
 ## Example of use
 ```kova
 define main -> {
-	var v1 "Hi"
-	var v2 "Hi"
+	var c1 "hi"
+	var c2 "hi"
 
-	if defined v1 -> {
-		print "v1 is defined"
-
-		if eval v1 equal v2 -> {
-			print "v1 is the same as v2"
-		}
-	}
+	eval %c1% equal %c2% -> print "Both c1 and c2 are the exact same thing%escEM%"
 }
 ```
