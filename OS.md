@@ -20,13 +20,14 @@ define main -> {
 Write on a file.
 ## Basic Syntaxis
 ```kova
-out <path> -> {
+out <path> <derivator> {
 }
 ```
 ## Arguments
 | Argument | Definition | 
 | -------- | ---------- |
 | Path | Path of the file that will be written on |
+| Derivator | -> (>) ->> (>>), just like batch|
 ## Example of use
 ```kova
 define main -> {
