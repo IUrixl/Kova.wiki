@@ -41,7 +41,7 @@ define main -> {
 Safe wrapper of the "where" command in batch, allowing you to save the path of your query. In case it doesn't exist, it will return an empty string.
 ## Basic Syntaxis
 ```kova
-where-as <query> -> <returnVariable>
+where <query> -> <returnVariable>
 ```
 ## Arguments
 | Argument | Definition | 
@@ -51,7 +51,7 @@ where-as <query> -> <returnVariable>
 ## Example of use
 ```kova
 define main -> {
-	where-as kovac -> kovacPath
+	where kovac -> kovacPath
 	print "kovac is on: %kovacPath%"
 }
 ```
