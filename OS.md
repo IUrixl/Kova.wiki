@@ -57,6 +57,28 @@ define main -> {
 ```
 
 # Directory
+Directory management command
+## Basic Syntaxis
+```kova
+directory <keyword> <path>
+```
+## Arguments
+| Argument | Definition | 
+| -------- | ---------- |
+| keyword | Directory operator|
+| path | Folder name |
+## Directory Operators
+| Operator| Definition | 
+| -------- | ---------- |
+| new | Create folder |
+| destroy | Destroy folder |
+## Example of use
+```kova
+define main -> {
+	directory new temp
+}
+```
+
 # Delete
 Delete a file.
 ## Basic Syntaxis
